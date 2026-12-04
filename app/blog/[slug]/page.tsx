@@ -1,3 +1,4 @@
+import { isPruned } from '../../../lib/approved-pruning';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA } from '../../components';
@@ -12,7 +13,7 @@ import path from 'node:path';
 
 function inlineLinks(text:string){return text.split(/(\[[^\]]+\]\(https?:\/\/[^)]+\)|\[[^\]]+\]\(\/[^)]+\))/g).filter(Boolean).map((part,index)=>{const match=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);return match?<a href={match[2]} key={index}>{match[1]}</a>:part;});}
 
-export function generateStaticParams() { return [...blogPosts.map(p => ({ slug: p.slug })), ...Object.keys(aug21Meta).map(slug => ({ slug })), ...Object.keys(aug23Meta).map(slug => ({ slug }))]; }
+export function generateStaticParams() { return [...blogPosts.map(p => ({ slug: p.slug })), ...Object.keys(aug21Meta).map(slug => ({ slug })), ...Object.keys(aug23Meta).map(slug => ({ slug }))].filter(post => !isPruned('/blog/' + post.slug)); }
 
 const tocSlug=(value:string)=>value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')||'section';
 function displayDate(value: string) {

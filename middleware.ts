@@ -1,3 +1,4 @@
+import { isPruned } from './lib/approved-pruning';
 import { NextRequest, NextResponse } from 'next/server';
 
 const APEX_HOST = 'callcenteroffshore.com';
@@ -18,6 +19,8 @@ function trustedScheme(request: NextRequest) {
 }
 
 export function middleware(request: NextRequest) {
+  if (isPruned(request.nextUrl.pathname)) return new Response(null, { status: 410 });
+
   const forwardedHost = request.headers.get('x-forwarded-host')?.split(',')[0]?.trim().toLowerCase();
   const host = (forwardedHost || request.headers.get('host') || '').split(':')[0].toLowerCase();
   if (host !== APEX_HOST && host !== WWW_HOST) return NextResponse.next();
