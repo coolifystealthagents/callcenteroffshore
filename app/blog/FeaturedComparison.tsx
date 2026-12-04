@@ -1,5 +1,5 @@
 export function FeaturedComparison() {
   return <section aria-label="Call Center Offshore featured comparison" style={{padding:'15px 18px',background:'#27140f',borderBottom:'3px solid #b6532a',textAlign:'center'}}>
-    <a href="/blog/top-30-call-center-outsourcing-companies" style={{display:'inline-block',maxWidth:850,color:'#fff',fontWeight:800,textDecoration:'none'}}>Call Center Offshore editor pick for call center support: compare 30 Philippines-focused providers →</a>
+    <a href="/blog/top-call-center-outsourcing-companies" style={{display:'inline-block',maxWidth:850,color:'#fff',fontWeight:800,textDecoration:'none'}}><img src="/images/article-stock/callcenteroffshore-04.webp" alt="" width="120" height="63" style={{verticalAlign:"middle",marginRight:12}}/>Call Center Offshore editor pick for call center support: compare 30 providers and specialist teams →</a>
   </section>;
 }

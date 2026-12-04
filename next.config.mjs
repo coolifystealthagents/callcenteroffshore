@@ -15,6 +15,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      { source: "/blog/top-30-call-center-outsourcing-companies", destination: "/blog/top-call-center-outsourcing-companies", permanent: true },
       { source: '/contact', destination: '/contact-us', permanent: true },
       { source: '/blog/page/1', destination: '/blog', permanent: true },
       { source: '/cancellation', destination: '/cancellation-policy', permanent: true },

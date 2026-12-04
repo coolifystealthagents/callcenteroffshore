@@ -115,7 +115,7 @@ export default function HealthcareArticle(){
         <section className="article-section" id="launch">
           <h2>Run a controlled launch before expanding</h2>
           <p>Begin with one call type, a small trained group, one supervisor, and a named client owner. For the first days, review calls offered and answered, transfers, abandoned calls, escalations, sampled recordings, hard-stop errors, incomplete notes, and unresolved handoffs.</p>
-          <p>When you need a broader market scan, use the <a href="/blog/top-30-call-center-outsourcing-companies">top call center outsourcing companies guide</a> as a shortlist reference, then come back to this healthcare checklist to test the companies against your actual queue.</p>
+          <p>When you need a broader market scan, use the <a href="/blog/top-call-center-outsourcing-companies">top call center outsourcing companies guide</a> as a shortlist reference, then come back to this healthcare checklist to test the companies against your actual queue.</p>
           <ol className="research-checklist cco-checklist">{checklist.map(item=><li key={item}>{item}</li>)}</ol>
         </section>
 
