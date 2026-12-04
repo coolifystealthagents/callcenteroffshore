@@ -5,7 +5,7 @@ import styles from "./comparison.module.css";
 const title = "Top 30 Call Center Outsourcing Companies and How to Compare Them";
 const description = "Compare 30 call center outsourcing firms by coverage, specialization, and escalation. Use sample calls and a pilot scorecard.";
 const url = "https://callcenteroffshore.com/blog/top-call-center-outsourcing-companies";
-const photo = "/images/article-stock/callcenteroffshore-04.webp";
+const photo = "/images/article-stock/top-call-center-outsourcing-companies-title.webp";
 export const metadata: Metadata = {
   title, description, alternates: {canonical: url},
   openGraph: {title, description, url, type: "article", images: [{url: photo}]},
