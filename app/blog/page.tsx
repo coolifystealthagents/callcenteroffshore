@@ -1,13 +1,11 @@
+import { stockCover } from "../../lib/site-stock.mjs";
 import { Header, Footer } from "../components";
 import Image from "next/image";
 import { allBlogPosts, blogPageCount } from "../blog-catalog";
 import { postsPerPage } from "../fleet-data";
 const formatDate = (date: string) => new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
+const postImage = (post: { slug: string }) => stockCover(post.slug);
 const fallbackImage = "/images/service-photography/editorial-library-5453808.jpg";
-const postImage = (post: unknown) => {
-  const hero = (post as { hero?: unknown }).hero;
-  return typeof hero === "string" && hero.startsWith("/") ? hero : fallbackImage;
-};
 export const metadata = {
   title: "Virtual assistant and outsourcing guides",
   description:

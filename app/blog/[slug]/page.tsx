@@ -1,3 +1,4 @@
+import { stockCover } from "../../../lib/site-stock.mjs";
 import { isPruned } from '../../../lib/approved-pruning';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -29,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = blogPosts.find(x => x.slug === slug);
   if (!p) return {};
   const canonical = `https://callcenteroffshore.com/blog/${slug}`;
-  const hero = 'hero' in p && typeof p.hero === 'string' ? p.hero : '/blog-thumbnail.svg';
+  const hero = stockCover(slug);
   return { title: p.title, description: p.excerpt, alternates: { canonical }, openGraph: { title: p.title, description: p.excerpt, url: canonical, type: 'article', images: [{ url: `https://callcenteroffshore.com${hero}`, width: hero.startsWith('/oct12-heroes/') ? 1536 : 1200, height: hero.startsWith('/oct12-heroes/') ? 1024 : 630, alt: p.title }] } };
 }
 
@@ -47,14 +48,14 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   const originalBody = (p as typeof p & { body?: readonly string[] }).body;
   const related = blogPosts.filter(x => x.slug !== p.slug).slice(0, 3);
   const organization = { '@type': 'Organization', '@id': 'https://callcenteroffshore.com/#organization', name: site.brand, url: 'https://callcenteroffshore.com' };
-  const hero = 'hero' in p && typeof p.hero === 'string' ? p.hero : '/blog-thumbnail.svg';
+  const hero = stockCover(slug);
   const schema = { '@context': 'https://schema.org', '@type': 'Article', '@id': `${canonical}#article`, headline: p.title, description: p.excerpt, mainEntityOfPage: canonical, image: `https://callcenteroffshore.com${hero}`, author: organization, publisher: organization, datePublished: p.published, dateModified: p.modified ?? p.published };
   const draftPost=p as typeof p & {draftPath?:string;published:string;hero?:string};
   if(draftPost.draftPath){const raw=fs.readFileSync(path.join(process.cwd(),draftPost.draftPath),'utf8');const body=raw.replace(/^---[\s\S]*?---\s*/,'').replace(/^#[^\n]+\n+/, '');const tocItems=Array.from(body.matchAll(/^##\s+(.+)$/gm)).map((m)=>({id:tocSlug(m[1]),label:m[1],level:2 as const}));const blocks=body.split(/\n\n+/).filter(Boolean).map((part,index)=>part.startsWith('## ')?<h2 key={index} id={tocSlug(part.slice(3))}>{part.slice(3)}</h2>:part.startsWith('- ')?<ul key={index}>{part.split('\n').map((line,item)=><li key={item}>{inlineLinks(line.replace(/^- /,''))}</li>)}</ul>:<p key={index}>{inlineLinks(part)}</p>);return <><Header/><main><article className="section"><div className="container article-shell"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/><p className="eyebrow">{site.brand} blog</p><h1>{p.title}</h1><p className="lead">{p.excerpt}</p><time dateTime={draftPost.published}>Published {displayDate(draftPost.published)}</time><img src={hero} width="1536" height="1024" alt={`${p.title} editorial illustration`} style={{width:'100%',height:'auto',borderRadius:12}}/><StickyArticleToc scope=".article-shell" initialItems={tocItems} /><section className="card">{blocks}</section></div></article><CTA/></main><Footer/></>}
   return <><Header /><main><article className="section"><div className="container article-shell">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     <p className="eyebrow">{site.brand} blog</p><h1>{p.title}</h1><p className="lead">{p.excerpt}</p>{p.published && <time dateTime={p.published}>Published {displayDate(p.published)}</time>}
-    <img src="/blog-thumbnail.svg" width="1200" height="630" alt="Call Center Offshore article thumbnail" style={{ width: '100%', height: 'auto', borderRadius: 12 }} />
+    <img src={stockCover(slug)} width="1200" height="630" alt="Call Center Offshore article thumbnail" style={{ width: '100%', height: 'auto', borderRadius: 12 }} />
     {originalBody?.length ? <section className="card">{originalBody.map((paragraph, index) => <p key={`original-${index}`}>{paragraph}</p>)}</section> : null}
     {p.contextualService ? <section className="card"><p>{p.contextualService.text} See the <a href={p.contextualService.href}>{p.contextualService.label}</a>.</p></section> : null}
     <section className="card"><h2>Related Articles</h2><div className="blog-grid-new">{related.map(r => <a className="blog-card-new" href={`/blog/${r.slug}`} key={r.slug}><h3>{r.title}</h3><p>{r.excerpt}</p></a>)}</div></section>
