@@ -127,6 +127,13 @@ body{overflow-x:clip}
 .cco-cmp-rail{position:sticky;top:92px;display:flex;flex-direction:column;gap:14px;height:calc(100dvh - 112px);min-height:420px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 .cco-cmp-toc{border:1px solid #cbd7d5;border-radius:14px;background:#fff;padding:18px;box-shadow:0 16px 42px rgba(7,28,44,.07);flex:0 0 auto}
 .cco-cmp-toc-title{margin:0 0 10px;color:#071c2c;font:900 12px 'Space Grotesk',Manrope,sans-serif;text-transform:uppercase;letter-spacing:.12em}
+.cco-cmp-toc-desktop{display:block}
+.cco-cmp-toc-mobile{display:none}
+.cco-cmp-toc-mobile summary{cursor:pointer;list-style:none;margin:0;color:#071c2c;font:900 12px 'Space Grotesk',Manrope,sans-serif;text-transform:uppercase;letter-spacing:.12em}
+.cco-cmp-toc-mobile summary::-webkit-details-marker{display:none}
+.cco-cmp-toc-mobile summary:after{content:' +';color:#0f8f73}
+.cco-cmp-toc-mobile[open] summary{margin-bottom:10px}
+.cco-cmp-toc-mobile[open] summary:after{content:' −'}
 .cco-cmp-toc nav{display:block}
 .cco-cmp-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .cco-cmp-toc a{display:block;padding:7px 8px;border-left:2px solid transparent;color:#294755;font-size:13px;line-height:1.35;text-decoration:none}
@@ -146,6 +153,8 @@ body{overflow-x:clip}
   .cco-cmp-layout{grid-template-columns:1fr}
   .cco-cmp-body{order:1}
   .cco-cmp-rail{order:2;position:static;height:auto;min-height:0;overflow:visible}
+  .cco-cmp-toc-desktop{display:none}
+  .cco-cmp-toc-mobile{display:block}
   .cco-cmp-banner{flex-direction:column;align-items:flex-start;padding:24px 22px;box-shadow:6px 6px 0 rgba(35,213,229,.18)}
   .cco-cmp-banner-btn{width:100%}
   .cco-cmp-cta-card{margin-top:0}

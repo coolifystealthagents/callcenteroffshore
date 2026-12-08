@@ -298,16 +298,30 @@ export default function OutsourcingComparisonArticle() {
 
             <aside className="cco-cmp-rail" aria-label="Article tools">
               <div className="cco-cmp-toc">
-                <p className="cco-cmp-toc-title">On this page</p>
-                <nav aria-label="Table of contents">
-                  <ol>
-                    {toc.map((item) => (
-                      <li key={item.id}>
-                        <a href={`#${item.id}`}>{item.label}</a>
-                      </li>
-                    ))}
-                  </ol>
-                </nav>
+                <div className="cco-cmp-toc-desktop">
+                  <p className="cco-cmp-toc-title">On this page</p>
+                  <nav aria-label="Table of contents">
+                    <ol>
+                      {toc.map((item) => (
+                        <li key={item.id}>
+                          <a href={`#${item.id}`}>{item.label}</a>
+                        </li>
+                      ))}
+                    </ol>
+                  </nav>
+                </div>
+                <details className="cco-cmp-toc-mobile">
+                  <summary>On this page</summary>
+                  <nav aria-label="Table of contents">
+                    <ol>
+                      {toc.map((item) => (
+                        <li key={item.id}>
+                          <a href={`#${item.id}`}>{item.label}</a>
+                        </li>
+                      ))}
+                    </ol>
+                  </nav>
+                </details>
               </div>
               <div className="cco-cmp-cta-card">
                 <p className="cco-cmp-cta-kicker">Need a call team?</p>
