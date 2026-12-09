@@ -1,0 +1,19 @@
+Call Center Offshore — IVR Management and Call Flow Reporting for Offshore Call Center Support
+
+Test every menu path against the destination team and identify where callers need a faster exit.
+
+Scope to discuss
+- IVR Administration and Call Flow Maintenance
+- Call Flow and Routing Performance Reporting
+- Optimization Recommendations for Menu and Queue Handling
+
+Example to request
+Sample IVR call flow report showing menu paths, abandonment points, queue routing outcomes, and key performance metrics, with identifying data masked
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

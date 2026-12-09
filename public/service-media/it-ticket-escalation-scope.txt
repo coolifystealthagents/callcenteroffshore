@@ -1,0 +1,19 @@
+Call Center Offshore — Ticket Logging, Routing and Escalation Management
+
+Give the technical team the ticket history, severity and impact in time to act.
+
+Scope to discuss
+- Ticket intake and categorization process
+- Tiered routing rules and escalation paths
+- Hand-off documentation to internal IT or specialist engineers
+
+Example to request
+Sample ticket workflow diagram and redacted escalation report with response times
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

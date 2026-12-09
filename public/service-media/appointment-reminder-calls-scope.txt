@@ -1,0 +1,19 @@
+Call Center Offshore — Appointment Confirmation and Reminder Calling
+
+Confirm attendance, log requested changes and send cancellations back to the scheduler while the slot is usable.
+
+Scope to discuss
+- Confirmation and reminder cadence
+- Follow-up communication workflow
+- No-show and fill-rate reporting
+
+Example to request
+Sample reminder call script and a confirmation rate report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

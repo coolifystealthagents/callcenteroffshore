@@ -1,0 +1,19 @@
+Call Center Offshore — Bilingual English and Spanish Technical Support
+
+Give support agents the symptoms, environment and steps already tried before sending a technical issue to a specialist.
+
+Scope to discuss
+- Language coverage: English and Spanish agents
+- Channels supported: phone, chat and email
+- Time-zone staffing schedule for US hours
+
+Example to request
+Sample bilingual call recordings or QA scorecards and agent language assessment criteria
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

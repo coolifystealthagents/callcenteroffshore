@@ -1,0 +1,19 @@
+Call Center Offshore — On-Call Scheduling and Escalation
+
+Make the notification chain explicit so an unanswered alert moves to the next authorized contact.
+
+Scope to discuss
+- On-call rotation setup
+- Notification protocols
+- Escalation and contact order
+
+Example to request
+Sample on-call schedule and escalation protocol document
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

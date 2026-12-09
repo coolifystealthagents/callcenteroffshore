@@ -1,0 +1,19 @@
+Call Center Offshore — Payment Processing Support Services
+
+Record payment questions and route customers through approved payment channels without collecting sensitive details in notes.
+
+Scope to discuss
+- Supported payment types
+- Payment security and data-handling practices
+- Payment plan enrollment workflow
+
+Example to request
+Sample call flow for payment intake and PCI handling procedures
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us
