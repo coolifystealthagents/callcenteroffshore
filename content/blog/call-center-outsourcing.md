@@ -44,7 +44,7 @@ Put the hours in the contract. Do not leave them in a side chat. Your own team c
 
 The partner handles the steady flow of simple questions. This can lift morale when the queue has been heavy for months. A partner should also send you a weekly report.
 
-Look for call counts, wait times, first-contact fixes, and open items. Use the report to fix the cause. Do not use it just to score the agents.
+Look for call counts, wait times, first-contact fixes, and open items. Use the report to fix the cause. Do not use it only to score the agents.
 
 | Benefit | Description | Impact on Business |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Give limited access and a practice queue. Do not make a live customer the first 
 
 Hidden costs are easy to miss. The base rate looks low, but extra hours and reports add up. Fix it with a full rate sheet.
 
-Ask for the cost of a busy week, a quiet week, and a holiday. Put the numbers in the contract. Then compare the full price, not just the hourly rate.
+Ask for the cost of a busy week, a quiet week, and a holiday. Put the numbers in the contract. Then compare the full price, with every fee included.
 
 Quality can slide over time. The first month is strong, then the scores slide. Fix it with a set review.
 
@@ -131,17 +131,21 @@ Add tax, benefits, desks, tools, and manager time to the in-house side. Savings 
 
 Run a small pilot, then compare the full cost before you scale.
 
-## A hypothetical example
+## A real case study: Samsung and Teleperformance
 
-This example is made up. It shows how the steps fit together.
+Samsung Electronics Benelux faced rising operating costs and inefficient support processes. It worked with Teleperformance, a call center outsourcing company, on customer service for the region. The partnership added speech and data analytics. Samsung also built a chatbot named Sam with Teleperformance's conversation designers.
 
-A 30-person ticket firm gets a rush of password and billing calls. The firm picks one vendor for the password queue. It keeps billing and refunds in house.
+Teleperformance publishes the results on its [client story page](https://www.tp.com/en-us/insights-list/client-stories/samsung-an-effective-formula-for-continuous-cx-success/). NPS rose by 54%. The team handled 20% more volume and cut cost per contact by 30%. Attrition fell by 50%.
 
-They write a short handoff note and a list of approved answers. The vendor trains on a test account for one week. A supervisor reviews ten calls a day for the first month.
+NPS is a common way to measure customer satisfaction. It asks customers if they would recommend the brand.
 
-After six weeks, the firm checks the data. Wait times fall, and the notes are clean. Two call types still bounce back, so the firm moves them in house.
+A 54% rise is large. The page ties the gain to Sam and to analytics that let supervisors review calls without listening to each one.
 
-The vendor keeps the rest. The service is not perfect. The team uses the report to fix one cause at a time.
+Samsung later shut off email and Samsung chat as customer service channels. The company made that change after adding Sam. The page does not give a date for the change.
+
+What can you copy? Pick one queue and one clear measure. Ask the vendor to show that measure before and after a short pilot. Samsung's gain came with new tools and a tighter process, so ask how the partner will change the work.
+
+Your numbers will differ. Your call types and starting point are not the same. Use the case to ask better questions. Do not assume you will get the same result.
 
 ## Set the rules before you sign
 
@@ -179,9 +183,10 @@ A small queue can start in a few weeks, while a large or complex queue takes lon
 
 ### What should we measure?
 
-Track answer time, wait time, repeat calls, first-contact fixes, note quality, and open items. Add a simple customer check. Use the data to fix causes, not just to rank agents.
+Track answer time, wait time, repeat calls, first-contact fixes, note quality, and open items. Add a simple customer check. Use the data to fix causes. Do not use it only to rank agents.
 
 ## References
 
 Pay and outlook data: Bureau of Labor Statistics, [Customer Service Representatives](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm).
 Data safety guide: Federal Trade Commission, [Data Breach Response](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business).
+Case study: Teleperformance, [Samsung: An effective formula for continuous CX success](https://www.tp.com/en-us/insights-list/client-stories/samsung-an-effective-formula-for-continuous-cx-success/).
