@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/call-center-outsourcing.before.md",
   "before_sha256": "9b8328e440824aeedc8c918c29389563b3d88b2bc81be6cc512bbc33cba6388d",
   "audit_path": "publishing/humanizer/audit/call-center-outsourcing.md",
-  "final_sha256": "b5aa01f4b699df701a04db179fb1fc8034e63aabf2d214917e1ba4696ba5a649",
+  "final_sha256": "18812c0412a96ce25d5ac76317bad7750007364ba51615cc7108b2fe8d32b1e9",
   "passes": [
     "humanize",
     "audit",

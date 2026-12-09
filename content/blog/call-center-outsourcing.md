@@ -133,19 +133,25 @@ Run a small pilot, then compare the full cost before you scale.
 
 ## A real case study: Samsung and Teleperformance
 
-Samsung Electronics Benelux faced rising operating costs and inefficient support processes. It worked with Teleperformance, a call center outsourcing company, on customer service for the region. The partnership added speech and data analytics. Samsung also built a chatbot named Sam with Teleperformance's conversation designers.
+Samsung Electronics Benelux faced rising operating costs and inefficient support processes. It worked with Teleperformance, a call center outsourcing company, on customer service for the region.
 
-Teleperformance publishes the results on its [client story page](https://www.tp.com/en-us/insights-list/client-stories/samsung-an-effective-formula-for-continuous-cx-success/). NPS rose by 54%. The team handled 20% more volume and cut cost per contact by 30%. Attrition fell by 50%.
+The partnership added speech and data analytics. Samsung also built a chatbot named Sam with Teleperformance's conversation designers.
+
+Teleperformance publishes the results on its [client story page](https://www.tp.com/en-us/insights-list/client-stories/samsung-an-effective-formula-for-continuous-cx-success/). The page reports a 54-point rise in NPS.
+
+The team handled 20% more volume and cut cost per contact by 30%. Attrition fell by 50%.
 
 NPS is a common way to measure customer satisfaction. It asks customers if they would recommend the brand.
 
-A 54% rise is large. The page ties the gain to Sam and to analytics that let supervisors review calls without listening to each one.
+A 54-point rise is large. The page ties the gain to Sam and to analytics that let supervisors review calls without listening to each one.
 
 Samsung later shut off email and Samsung chat as customer service channels. The company made that change after adding Sam. The page does not give a date for the change.
 
-What can you copy? Pick one queue and one clear measure. Ask the vendor to show that measure before and after a short pilot. Samsung's gain came with new tools and a tighter process, so ask how the partner will change the work.
+What can you copy? Pick one queue and one clear measure. Ask the vendor to show that measure before and after a short pilot.
 
-Your numbers will differ. Your call types and starting point are not the same. Use the case to ask better questions. Do not assume you will get the same result.
+Samsung's gain came with new tools and a tighter process. Ask how the partner will change the work.
+
+Your numbers will differ. Your call types and starting point are not the same. Do not assume you will get the same result.
 
 ## Set the rules before you sign
 
@@ -183,7 +189,9 @@ A small queue can start in a few weeks, while a large or complex queue takes lon
 
 ### What should we measure?
 
-Track answer time, wait time, repeat calls, first-contact fixes, note quality, and open items. Add a simple customer check. Use the data to fix causes. Do not use it only to rank agents.
+Track answer time, wait time, repeat calls, first-contact fixes, note quality, and open items. Add a simple customer check.
+
+Use the data to fix causes. Do not use it only to rank agents.
 
 ## References
 

@@ -22,9 +22,12 @@ The reviewer rejected the self-labeled hypothetical example because the sheet re
 - Changed "Do not use it just to score the agents" to "Do not use it only to score the agents."
 - Split "Use the data to fix causes, not just to rank agents" into two direct sentences.
 - Kept the source caveat that the page gives no date for the channel change, so the article does not invent one.
+- Split the long case-study paragraphs and the last FAQ answer at natural idea boundaries, because the first case-study draft left four-sentence blocks. Every body paragraph now holds two or three sentences.
+- Changed "NPS rose by 54 points" to "The page reports a 54-point rise in NPS" so the figure is clearly attributed to the vendor page. The page's counter labels the same figure "54% point increase in NPS", so the article keeps the 54-point wording and does not call it a measured percentage.
+- Re-read the full file after those paragraph edits and confirmed no meaning, link, table cell, FAQ answer or reference changed.
 
 ## Fact check
-The new claims come from the Teleperformance page "Samsung: An effective formula for continuous CX success", read on 2026-12-09. The page reports a 54% increase in NPS, 20% higher volume handled, a 30% reduction in cost per contact, a 50% decrease in attrition, speech and data analytics, a chatbot named Sam, and the shutdown of email and Samsung chat as service channels. The article does not add a client quote, a date, or a result beyond that page. The two existing references, the BLS pay and outlook page and the FTC data breach guide, are unchanged. No link target, table cell, FAQ answer, title, description, or publication date changed.
+The new claims come from the Teleperformance page "Samsung: An effective formula for continuous CX success", read on 2026-12-09. The page reports a 54-point increase in NPS (its counter reads "54% point increase"), 20% higher volume handled, a 30% reduction in cost per contact, a 50% decrease in attrition, speech and data analytics, a chatbot named Sam, and the shutdown of email and Samsung chat as service channels. The article does not add a client quote, a date, or a result beyond that page. The two existing references, the BLS pay and outlook page and the FTC data breach guide, are unchanged. No link target, table cell, FAQ answer, title, description, or publication date changed.
 
 ## Measured result
-The final file is 1,739 prose words. The gate reports average sentence length 9.45 words, 0 sentences over 25 words, and estimated Flesch-Kincaid grade 3.70. Plain-language review: complete. Facts preserved: yes.
+The final file is 1,737 prose words. The gate reports average sentence length 9.44 words, 0 sentences over 25 words, and estimated Flesch-Kincaid grade 3.69. Plain-language review: complete. Facts preserved: yes.
