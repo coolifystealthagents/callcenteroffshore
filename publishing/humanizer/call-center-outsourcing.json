@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-outsourcing.before.md",
+  "before_sha256": "bd21b3e9eda3be51989cdf2e451bb0c5f4405520bd00273870c211dfca9abad4",
+  "audit_path": "publishing/humanizer/audit/call-center-outsourcing.md",
+  "final_sha256": "9b8328e440824aeedc8c918c29389563b3d88b2bc81be6cc512bbc33cba6388d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Comprehensive Guide to Call Center Outsourcing for Business Efficiency",
+    "What call center outsourcing means",
+    "Key benefits for your business",
+    "How to choose the right partner",
+    "Questions to ask each vendor",
+    "Common challenges and how to fix them",
+    "A simple vendor scorecard",
+    "What it costs and how to check savings",
+    "A hypothetical example",
+    "Set the rules before you sign",
+    "Next step",
+    "Common questions",
+    "What are the typical cost savings from call center outsourcing?",
+    "Is call center outsourcing bad for customer service?",
+    "How do we keep customer data safe?",
+    "How fast can we start?",
+    "What should we measure?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

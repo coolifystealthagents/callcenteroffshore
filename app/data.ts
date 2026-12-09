@@ -1,3 +1,4 @@
+import { december09BlogPosts } from './blog-dec09';
 import { isPruned } from '../lib/approved-pruning';
 import { augustEighteenBlogPosts } from './blog-aug18';
 import { august31BlogPosts } from './blog-aug31';
@@ -305,6 +306,7 @@ const augustSeventeenBlogPosts: { slug: string; title: string; excerpt: string; 
   ];
 
 blogPosts.push(...september25BlogPosts, ...september24BlogPosts, ...september23BlogPosts, ...september22BlogPosts, ...september18BlogPosts, ...september10BlogPosts, ...september9BlogPosts, ...september8BlogPosts, ...september7BlogPosts, ...september3BlogPosts, ...augustThirteenBlogPosts, ...augustFourteenBlogPosts, ...augustSeventeenBlogPosts, ...augustEighteenBlogPosts, ...august31BlogPosts, ...september1BlogPosts, ...september2BlogPosts, ...september4BlogPosts);
+blogPosts.push(...december09BlogPosts);
 
 export const newestFirstBlogPosts = blogPosts
   .filter(post => !isPruned('/blog/' + post.slug))
