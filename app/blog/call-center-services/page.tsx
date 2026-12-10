@@ -1,0 +1,141 @@
+import type { Metadata } from 'next';
+import fs from 'node:fs';
+import path from 'node:path';
+import { Header, Footer, CTA } from '../../components';
+
+const SLUG = 'call-center-services';
+const TITLE = 'Understanding Call Center Services: What Your Business Needs to Know';
+const DESCRIPTION = 'Learn about various call center services and how to select the right options to meet your business needs.';
+const PUBLISHED = '2026-12-10';
+const HERO = '/daily10/callcenteroffshore/call-center-services.png';
+
+const slugify = (v: string) => v.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') || 'section';
+
+function inline(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).filter(Boolean);
+  return parts.map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) return <a key={i} href={link[2]}>{link[1]}</a>;
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) return <strong key={i}>{bold[1]}</strong>;
+    return <span key={i}>{part}</span>;
+  });
+}
+
+type Block = { kind: 'h2' | 'h3' | 'p' | 'ul' | 'table'; text?: string; lines?: string[] };
+
+function parse(md: string): Block[] {
+  return md.split(/\n\n+/).filter(Boolean).map((raw) => {
+    const block = raw.trim();
+    if (block.startsWith('## ')) return { kind: 'h2', text: block.slice(3).trim() };
+    if (block.startsWith('### ')) return { kind: 'h3', text: block.slice(4).trim() };
+    if (block.startsWith('|')) {
+      return { kind: 'table', lines: block.split('\n').map((l) => l.trim()).filter((l) => !/^\|[\s|:-]+\|$/.test(l)) };
+    }
+    if (block.startsWith('- ')) return { kind: 'ul', lines: block.split('\n').map((l) => l.replace(/^- /, '').trim()) };
+    return { kind: 'p', text: block.replace(/\n/g, ' ') };
+  });
+}
+
+function Banner({ eyebrow, heading, body }: { eyebrow: string; heading: string; body: string }) {
+  return (
+    <section className="article-banner-shell" data-article-banner>
+      <div className="article-banner-panel">
+        <p className="article-banner-eyebrow">{eyebrow}</p>
+        <h2>{heading}</h2>
+        <span>{body}</span>
+        <a className="owner-sheet-banner-button" data-banner-cta href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
+      </div>
+    </section>
+  );
+}
+
+function Blocks({ blocks }: { blocks: Block[] }) {
+  return (
+    <>
+      {blocks.map((b, i) => {
+        if (b.kind === 'h2') return <h2 key={i} id={slugify(b.text!)}>{b.text}</h2>;
+        if (b.kind === 'h3') return <h3 key={i} id={slugify(b.text!)}>{b.text}</h3>;
+        if (b.kind === 'ul') return <ul key={i}>{b.lines!.map((l, j) => <li key={j}>{inline(l)}</li>)}</ul>;
+        if (b.kind === 'table') {
+          const rows = b.lines!.map((l) => l.split('|').map((c) => c.trim()).filter((c) => c !== ''));
+          const [head, ...rest] = rows;
+          return (
+            <div className="article-table-wrap" key={i}>
+              <table>
+                <thead><tr>{head.map((c, j) => <th key={j}>{c}</th>)}</tr></thead>
+                <tbody>{rest.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          );
+        }
+        return <p key={i}>{inline(b.text!)}</p>;
+      })}
+    </>
+  );
+}
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: `https://callcenteroffshore.com/blog/${SLUG}` },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: `https://callcenteroffshore.com/blog/${SLUG}`, type: 'article', images: [{ url: `https://callcenteroffshore.com${HERO}`, width: 1536, height: 1024, alt: TITLE }] },
+};
+
+export default function Page() {
+  const raw = fs.readFileSync(path.join(process.cwd(), 'content/blog', `${SLUG}.md`), 'utf8');
+  const body = raw.replace(/^---[\s\S]*?---\s*/, '').replace(/^#[^\n]+\n+/, '');
+  const blocks = parse(body);
+  const midAt = blocks.findIndex((b) => b.kind === 'h2' && b.text === 'Measuring service performance');
+  const endAt = blocks.findIndex((b) => b.kind === 'h2' && b.text === 'A simple way to start');
+  const before = midAt > 0 ? blocks.slice(0, midAt) : blocks;
+  const middle = midAt > 0 ? blocks.slice(midAt, endAt > 0 ? endAt : undefined) : [];
+  const after = endAt > 0 ? blocks.slice(endAt) : [];
+  const toc = blocks.filter((b) => b.kind === 'h2' && b.text !== 'References');
+  const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: TITLE, description: DESCRIPTION, datePublished: PUBLISHED, dateModified: PUBLISHED, mainEntityOfPage: `https://callcenteroffshore.com/blog/${SLUG}`, image: `https://callcenteroffshore.com${HERO}` };
+
+  return (
+    <>
+      <Header />
+      <main className="owner-article-page">
+        <div className="owner-article-container">
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+          <header className="owner-split-hero">
+            <div className="owner-hero-copy">
+              <p className="eyebrow">Blog</p>
+              <h1>{TITLE}</h1>
+              <p className="lead">{DESCRIPTION}</p>
+              <p className="owner-hero-meta"><time dateTime={PUBLISHED}>Published December 10, 2026</time><span>9 min read</span></p>
+            </div>
+            <figure className="owner-hero-art">
+              <img src={HERO} alt="Call center agents working at a shared support desk" width={1536} height={1024} />
+            </figure>
+          </header>
+          <div className="owner-article-grid">
+            <article className="owner-article-body">
+              <Banner eyebrow="Plan the first queue" heading="Get a clear queue plan before you sign." body="Tell us the call types, hours, and tools. We will map the first queue with you." />
+              <Blocks blocks={before} />
+              <Banner eyebrow="Check the numbers" heading="Measure what the work really changes." body="Use a short set of checks. Share the report and fix one cause at a time." />
+              <Blocks blocks={middle} />
+              <Banner eyebrow="Start small" heading="Test one queue with real calls." body="Run a short pilot, review the notes, then add more work only when it holds up." />
+              <Blocks blocks={after} />
+            </article>
+            <aside className="owner-rail" aria-label="Article sidebar">
+              <nav className="owner-toc-card" aria-label="On this page">
+                <strong>On this page</strong>
+                <ol>{toc.map((b) => <li key={b.text}><a href={`#${slugify(b.text!)}`}>{b.text}</a></li>)}</ol>
+              </nav>
+              <div className="owner-consult-card">
+                <strong>Need help with the first queue?</strong>
+                <p>Share your call types and hours. We will send a simple plan.</p>
+                <a className="owner-rail-cta" href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+      <CTA />
+      <Footer />
+    </>
+  );
+}

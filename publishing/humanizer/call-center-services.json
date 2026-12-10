@@ -1,0 +1,38 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-services.before.md",
+  "before_sha256": "e840e4a9a9b36bff62563d98f5b9974af12fc5332dad1d09bc88e2e7c8f55abf",
+  "audit_path": "publishing/humanizer/audit/call-center-services.md",
+  "final_sha256": "3e6506410612e635f1bf53d3399f340cd297ba56af0003b4df68b0e8c8c493d9",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Understanding Call Center Services: What Your Business Needs to Know",
+    "What call center services are",
+    "Types of services offered",
+    "Inbound customer support",
+    "Outbound and sales calls",
+    "After-hours and overflow cover",
+    "Technical help desk",
+    "Back-office support",
+    "How to choose the right mix",
+    "Integrating technology for better results",
+    "Measuring service performance",
+    "A hypothetical multi-channel example",
+    "A simple way to start",
+    "Common questions",
+    "What technologies are commonly used in modern call center services?",
+    "How do I know which service type fits my business?",
+    "Can a small team use call center services?",
+    "How should we protect customer data?",
+    "What should we measure first?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
