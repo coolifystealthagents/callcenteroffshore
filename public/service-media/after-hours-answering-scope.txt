@@ -1,0 +1,19 @@
+Call Center Offshore — After Hours Answering Service for Overnight, Weekend and Holiday Calls
+
+Give late callers a person who can take a useful message and reach the on-call owner when needed.
+
+Scope to discuss
+- What We Cover After Hours: live call answering, message taking, urgent-call escalation and next-business-day handoff
+- How Calls Are Handled: greeting scripts, call triage rules, escalation contacts and message delivery methods (email, SMS, ticket)
+- Setup and Coverage Planning: hours of coverage, time-zone alignment, call volume expectations and service-level targets
+
+Example to request
+Sample after-hours call flow and escalation matrix, plus a sample message summary or call log, so you can see how urgent and non-urgent calls are triaged and handed off
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

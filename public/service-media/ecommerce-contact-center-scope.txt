@@ -1,0 +1,19 @@
+Call Center Offshore — Ecommerce Customer Support
+
+Connect store orders, delivery questions and returns so shoppers hear one answer regardless of channel.
+
+Scope to discuss
+- Order Status, Returns & Exchange Handling
+- Billing, Refund & Payment Issue Resolution
+- Peak-Season Staffing & Channel Coverage
+
+Example to request
+Sample ecommerce call-flow script and a redacted QA scorecard showing how order, return, and billing contacts are handled and measured
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

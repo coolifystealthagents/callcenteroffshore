@@ -39,14 +39,14 @@ function parse(md: string): Block[] {
 
 function Banner({ eyebrow, heading, body }: { eyebrow: string; heading: string; body: string }) {
   return (
-    <section className="article-banner-shell" data-article-banner>
-      <div className="article-banner-panel">
-        <p className="article-banner-eyebrow">{eyebrow}</p>
+    <aside className="cco-cmp-banner" data-article-banner data-owner-banner>
+      <div className="cco-cmp-banner-copy">
+        <p className="eyebrow">{eyebrow}</p>
         <h2>{heading}</h2>
-        <span>{body}</span>
-        <a className="owner-sheet-banner-button" data-banner-cta href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
+        <p>{body}</p>
       </div>
-    </section>
+      <a className="cco-cmp-banner-btn" data-banner-cta href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
+    </aside>
   );
 }
 
@@ -56,15 +56,15 @@ function Blocks({ blocks }: { blocks: Block[] }) {
       {blocks.map((b, i) => {
         if (b.kind === 'h2') return <h2 key={i} id={slugify(b.text!)}>{b.text}</h2>;
         if (b.kind === 'h3') return <h3 key={i} id={slugify(b.text!)}>{b.text}</h3>;
-        if (b.kind === 'ul') return <ul key={i}>{b.lines!.map((l, j) => <li key={j}>{inline(l)}</li>)}</ul>;
+        if (b.kind === 'ul') return <ul className="cco-cmp-list" key={i}>{b.lines!.map((l, j) => <li key={j}>{inline(l)}</li>)}</ul>;
         if (b.kind === 'table') {
           const rows = b.lines!.map((l) => l.split('|').map((c) => c.trim()).filter((c) => c !== ''));
           const [head, ...rest] = rows;
           return (
-            <div className="article-table-wrap" key={i}>
+            <div className="cco-cmp-table-wrap" key={i}>
               <table>
                 <thead><tr>{head.map((c, j) => <th key={j}>{c}</th>)}</tr></thead>
-                <tbody>{rest.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>)}</tbody>
+                <tbody>{rest.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k} data-label={head[k] || ''}>{inline(c)}</td>)}</tr>)}</tbody>
               </table>
             </div>
           );
@@ -97,22 +97,22 @@ export default function Page() {
   return (
     <>
       <Header />
-      <main className="owner-article-page">
-        <div className="owner-article-container">
+      <main className="cco-cmp-page">
+        <div className="cco-cmp-frame">
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-          <header className="owner-split-hero">
-            <div className="owner-hero-copy">
+          <header className="cco-cmp-hero">
+            <div className="cco-cmp-hero-copy">
               <p className="eyebrow">Blog</p>
               <h1>{TITLE}</h1>
-              <p className="lead">{DESCRIPTION}</p>
-              <p className="owner-hero-meta"><time dateTime={PUBLISHED}>Published December 10, 2026</time><span>9 min read</span></p>
+              <p className="cco-cmp-lead">{DESCRIPTION}</p>
+              <p className="cco-cmp-meta"><time dateTime={PUBLISHED}>Published December 10, 2026</time><span>9 min read</span></p>
             </div>
-            <figure className="owner-hero-art">
+            <figure className="cco-cmp-hero-art">
               <img src={HERO} alt="Call center agents working at a shared support desk" width={1536} height={1024} />
             </figure>
           </header>
-          <div className="owner-article-grid">
-            <article className="owner-article-body">
+          <div className="cco-cmp-layout">
+            <article className="cco-cmp-body">
               <Banner eyebrow="Plan the first queue" heading="Get a clear queue plan before you sign." body="Tell us the call types, hours, and tools. We will map the first queue with you." />
               <Blocks blocks={before} />
               <Banner eyebrow="Check the numbers" heading="Measure what the work really changes." body="Use a short set of checks. Share the report and fix one cause at a time." />
@@ -120,15 +120,25 @@ export default function Page() {
               <Banner eyebrow="Start small" heading="Test one queue with real calls." body="Run a short pilot, review the notes, then add more work only when it holds up." />
               <Blocks blocks={after} />
             </article>
-            <aside className="owner-rail" aria-label="Article sidebar">
-              <nav className="owner-toc-card" aria-label="On this page">
-                <strong>On this page</strong>
-                <ol>{toc.map((b) => <li key={b.text}><a href={`#${slugify(b.text!)}`}>{b.text}</a></li>)}</ol>
-              </nav>
-              <div className="owner-consult-card">
+            <aside className="cco-cmp-rail" aria-label="Article sidebar">
+              <div className="cco-cmp-toc">
+                <div className="cco-cmp-toc-desktop">
+                  <p className="cco-cmp-toc-title">On this page</p>
+                  <nav aria-label="On this page">
+                    <ol>{toc.map((b) => <li key={b.text}><a href={`#${slugify(b.text!)}`}>{b.text}</a></li>)}</ol>
+                  </nav>
+                </div>
+                <details className="cco-cmp-toc-mobile">
+                  <summary>On this page</summary>
+                  <nav aria-label="On this page">
+                    <ol>{toc.map((b) => <li key={b.text}><a href={`#${slugify(b.text!)}`}>{b.text}</a></li>)}</ol>
+                  </nav>
+                </details>
+              </div>
+              <div className="cco-cmp-cta-card">
                 <strong>Need help with the first queue?</strong>
                 <p>Share your call types and hours. We will send a simple plan.</p>
-                <a className="owner-rail-cta" href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
+                <a className="cco-cmp-cta" href="https://callcenteroffshore.com/contact-us">Talk to our team</a>
               </div>
             </aside>
           </div>

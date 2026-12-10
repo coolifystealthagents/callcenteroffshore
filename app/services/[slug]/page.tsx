@@ -10,15 +10,15 @@ import { fleetServices } from '../../fleet-data';
 import { site } from '../../data';
 
 const base = `https://${site.domain.toLowerCase()}`;
-export function generateStaticParams() { return fleetServices.map(service => ({ slug: service.slug })); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+function originalParams() { return fleetServices.map(service => ({ slug: service.slug })); }
+async function originalMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const service = fleetServices.find(item => item.slug === slug);
   if (!service) return { title: 'Not found', robots: { index: false, follow: false } };
   return { title: service.title, description: service.desc, alternates: { canonical: `${base}/services/${slug}` }, openGraph: { title: service.title, description: service.desc, url: `${base}/services/${slug}`, images: [{ url: `${base}${refreshContent.services.find(x=>x.slug===slug)?.image || service.image}`, alt: service.title }] } };
 }
 
-export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
+async function OriginalService({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = fleetServices.find(item => item.slug === slug);
   if (!service) notFound();
@@ -60,3 +60,14 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
     <CTA title={`Ready to scope ${service.title.toLowerCase()}?`} text="Share your examples, schedule, tools, and manager-only decisions. We will shape a Philippines-based role brief around the real work." />
   </Motion></main><Footer /></>;
 }
+
+import {guides, guideMetadata, ServiceGuide} from "../_published/Guide";
+type RouteProps = Parameters<typeof OriginalService>[0];
+export async function generateStaticParams(){
+ const original=await originalParams();
+ const added=[{"slug": "inbound-customer-care"}, {"slug": "technical-help-desk"}, {"slug": "order-and-billing-support"}, {"slug": "appointment-scheduling"}, {"slug": "after-hours-answering"}, {"slug": "outbound-lead-qualification"}, {"slug": "customer-retention-support"}, {"slug": "subscription-renewal-and-cancellation-support"}, {"slug": "ecommerce-contact-center"}, {"slug": "healthcare-scheduling-support"}, {"slug": "call-quality-monitoring"}, {"slug": "live-chat-customer-support"}, {"slug": "payment-processing-support"}, {"slug": "billing-dispute-resolution-outsourcing"}, {"slug": "hipaa-compliant-answering-service"}, {"slug": "sales-support-and-upselling-call-center"}, {"slug": "outsourced-sales-closers"}, {"slug": "lead-capture-answering-service"}, {"slug": "ai-assisted-call-routing-and-resolution"}, {"slug": "collections-support-outsourcing"}, {"slug": "returns-management-support"}, {"slug": "multilingual-support-desk"}, {"slug": "outsourced-retail-customer-service-call-center"}, {"slug": "insurance-claims-support"}, {"slug": "email-support-service"}, {"slug": "password-reset-support"}, {"slug": "it-ticket-escalation"}, {"slug": "ivr-system-management-service"}, {"slug": "appointment-reminder-calls"}, {"slug": "medical-billing-support-outsourcing"}, {"slug": "holiday-answering-service"}, {"slug": "on-call-scheduling-and-notification"}];
+ const key=(p:Record<string,string>)=>"/services/"+p.slug;
+ return [...new Map([...original,...added].map(p=>[key(p),p] as const)).values()];
+}
+export async function generateMetadata(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];return page?guideMetadata(page):originalMetadata(props);}
+export default async function Page(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];if(!page)return OriginalService(props);return <><Header/><ServiceGuide page={page}/><Footer/></>;}

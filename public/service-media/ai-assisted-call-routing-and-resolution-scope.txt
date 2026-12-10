@@ -1,0 +1,19 @@
+Call Center Offshore — AI-Powered Issue Resolution and Routing
+
+Test the routing logic on real call types and give callers a dependable path to a human.
+
+Scope to discuss
+- Issue types resolved automatically
+- Escalation and specialist routing rules
+- Impact on repeat calls and queue times
+
+Example to request
+Sample routing flow and first-contact resolution metrics
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

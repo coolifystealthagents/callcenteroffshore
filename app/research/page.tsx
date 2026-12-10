@@ -1,3 +1,4 @@
+import { stockCover } from "../../lib/site-stock.mjs";
 import { Header, Footer } from "../components";
 import Image from "next/image";
 import { researchPosts } from "../fleet-data";
@@ -43,7 +44,7 @@ export default function Research() {
                   href={`/research/${p.slug}`}
                   key={p.slug}
                 >
-                  <Image className="research-card-image" src={p.hero || fallbackImage} alt={`Editorial image for ${p.title}`} width={1600} height={900} sizes="(max-width: 700px) 100vw, 33vw" loading="lazy" />
+                  <Image className="research-card-image" src={stockCover(p.slug)} alt={`Editorial image for ${p.title}`} width={1600} height={900} sizes="(max-width: 700px) 100vw, 33vw" loading="lazy" />
                   <span className="research-card-badge">Research report</span>
                   <h2>{p.title}</h2>
                   <time dateTime={p.published}>Published {formatDate(p.published)}</time>

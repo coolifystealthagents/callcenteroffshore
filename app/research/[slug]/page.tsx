@@ -1,3 +1,4 @@
+import { stockCover } from "../../../lib/site-stock.mjs";
 import type {Metadata} from 'next';
 import {StickyArticleToc} from '../../sticky-article-toc';
 import {notFound} from 'next/navigation';
@@ -28,9 +29,9 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
       type:'article',
       publishedTime:post.published,
       modifiedTime:post.modified,
-      images:[{url:`${baseUrl}${post.hero ?? '/offshore-call-center-agent.jpg'}`,width:1200,height:630,alt:post.title}],
+      images:[{url:`${baseUrl}${stockCover(post.slug)}`,width:1200,height:630,alt:post.title}],
     },
-    twitter:{card:'summary_large_image',title:post.title,description:post.excerpt,images:[`${baseUrl}${post.hero ?? '/offshore-call-center-agent.jpg'}`]},
+    twitter:{card:'summary_large_image',title:post.title,description:post.excerpt,images:[`${baseUrl}${stockCover(post.slug)}`]},
   };
 }
 
@@ -111,7 +112,7 @@ export default async function ResearchArticle({params}:{params:Promise<{slug:str
             <p className="eyebrow">{site.brand} research</p>
             <h1>{post.title}</h1>
             <p className="lead">{post.excerpt}</p>
-            {post.hero&&<img src={post.hero} alt="" className="research-report-hero"/>}
+            {<img src={stockCover(post.slug)} alt="" className="research-report-hero"/>}
             <div className="research-meta"><time dateTime={post.published}>Published {displayDate(post.published)}</time><span>{post.readingMinutes} min read</span><span>{post.sources.length} direct sources</span></div>
           </div>
         </header>

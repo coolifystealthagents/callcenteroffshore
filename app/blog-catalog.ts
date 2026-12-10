@@ -1,3 +1,4 @@
+import { isPruned } from '../lib/approved-pruning';
 import aug20Meta from './aug20-meta.json';
 import aug21Meta from './aug21-meta.json';
 import aug23Meta from './aug23-meta.json';
@@ -13,7 +14,7 @@ const metadataPosts = [aug23Meta, aug21Meta, aug20Meta].flatMap((records) =>
   })),
 );
 
-export const allBlogPosts = [...blogPosts, ...metadataPosts];
+export const allBlogPosts = [...blogPosts, ...metadataPosts].filter(post => !isPruned('/blog/' + post.slug));
 export const blogPageCount = Math.max(1, Math.ceil(allBlogPosts.length / postsPerPage));
 
 export function parseBlogPage(value: string) {

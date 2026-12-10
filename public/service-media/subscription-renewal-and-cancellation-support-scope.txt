@@ -1,0 +1,19 @@
+Call Center Offshore — Subscription Renewal, Upgrade and Cancellation Handling
+
+Keep renewal dates, cancellation requests and confirmation messages consistent across billing and support.
+
+Scope to discuss
+- Renewals and Upgrades
+- Cancellation Handling
+- Information Handoff to Sales Agents
+
+Example to request
+Sample cancellation call flow, plus a sample report of cancellation reasons
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

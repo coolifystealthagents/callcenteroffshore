@@ -1,0 +1,19 @@
+Call Center Offshore — Inbound call center services
+
+Make the first conversation useful even when the answer belongs to another team. Define the intake questions, routing rules and information that must accompany a transfer.
+
+Scope to discuss
+- Call Intake and Routing
+- Information Capture and Escalation
+- Call Handling Scope by Caller Type
+
+Example to request
+Sample call flow map with routing and escalation rules, plus an anonymized call handling report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us

@@ -1,1 +1,1 @@
-export function GET(){return new Response(`User-agent: *\nAllow: /\nSitemap: https://callcenteroffshore.com/sitemap.xml\n`,{headers:{'content-type':'text/plain'}})}
+export function GET(){return new Response(`User-agent: *\nAllow: /\nSitemap: https://callcenteroffshore.com/sitemap.xml\nSitemap: https://callcenteroffshore.com/service-guides-sitemap.xml\n`,{headers:{'content-type':'text/plain'}})}

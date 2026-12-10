@@ -1,3 +1,4 @@
+import { stockCover } from "../../../../lib/site-stock.mjs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -7,11 +8,8 @@ import { postsPerPage } from "../../../fleet-data";
 import { allBlogPosts, blogPageCount, parseBlogPage } from "../../../blog-catalog";
 import { FeaturedComparison } from "../../FeaturedComparison";
 export const dynamicParams = false;
+const postImage = (post: { slug: string }) => stockCover(post.slug);
 const fallbackImage = "/images/service-photography/editorial-library-5453808.jpg";
-const postImage = (post: unknown) => {
-  const hero = (post as { hero?: unknown }).hero;
-  return typeof hero === "string" && hero.startsWith("/") ? hero : fallbackImage;
-};
 
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
   const { page } = await params;

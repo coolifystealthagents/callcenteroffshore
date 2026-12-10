@@ -1,0 +1,19 @@
+Call Center Offshore — Order Processing and Tracking Support
+
+Take an order over the phone, check product and delivery details, and hand fulfillment a record it can use.
+
+Scope to discuss
+- Order intake and product selection assistance
+- Payment handling and order tracking
+- Value-added vs non-value-added process mapping
+
+Example to request
+Order-handling SOP with process map and sample order accuracy and handle-time report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://callcenteroffshore.com/contact-us
