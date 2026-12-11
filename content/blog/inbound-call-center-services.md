@@ -32,7 +32,7 @@ Your business sets the rules. The provider brings trained agents and a phone sys
 
 An inbound team can work from one site or from many. Agents use a headset and a computer. The phone system sends each call to the next free agent.
 
-A script can help. It should not sound like a robot. The agent should listen first. Then the agent can use the approved words.
+A script can help. It should not sound like a robot. The agent should listen first, then use the approved words.
 
 Some providers also take messages. A good message has the name, the number, the reason, and the best time to call back.
 
