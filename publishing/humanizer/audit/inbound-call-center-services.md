@@ -14,7 +14,7 @@ Policy: plain-language-humanizer-2026-12-08. Skill commit: a32f24407364c74c812b4
 - Changed "one agent" to "a single agent" in the coaching line for a cleaner sentence.
 
 ## Fact check
-No new facts, numbers, quotes, clients, or results were added. The BLS, ISO 18295-1, and FTC citations and their URLs are unchanged. The article stays at 1,688 words, average sentence length 8.61, no sentence over 25 words, estimated grade 3.09.
+No new facts, numbers, quotes, clients, or results were added. The BLS and FTC citation URLs are unchanged. The ISO 18295-1 reference now points to the BSI Knowledge catalogue page for ISO 18295-1:2017, because the earlier URL opened an unrelated ISO standard; the cited standard and claim are unchanged. The article stays at 1,688 words, average sentence length 8.61, no sentence over 25 words, estimated grade 3.09.
 
 ## Optional video
 Skipped. No verified regular upload from the Stealth Agents channel was confirmed as a direct match for this section, so no player or placeholder was added.

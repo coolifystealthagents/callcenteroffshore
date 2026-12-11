@@ -208,6 +208,6 @@ Pick a queue with clear steps and high volume. Order status and simple account q
 
 Pay and outlook data: U.S. Bureau of Labor Statistics, [Customer Service Representatives](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm).
 
-Contact center standard: International Organization for Standardization, [ISO 18295-1](https://www.iso.org/standard/64994.html).
+Contact center standard: British Standards Institution, [ISO 18295-1:2017](https://knowledge.bsigroup.com/products/customer-contact-centres-requirements-for-customer-contact-centres-1).
 
 Data safety guide: Federal Trade Commission, [Data Breach Response](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business).
