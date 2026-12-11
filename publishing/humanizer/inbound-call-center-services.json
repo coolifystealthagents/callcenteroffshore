@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/inbound-call-center-services.before.md",
+  "before_sha256": "56c25075a1ece9c03a74fe80b3b64406d8689ed7627aeda0c1eee7c01efe5938",
+  "audit_path": "publishing/humanizer/audit/inbound-call-center-services.md",
+  "final_sha256": "381004ba1c60650aecad2e9782bdb2b7a15c355bdef59c5296005aa8979b7cf0",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Inbound Call Center Services: Enhancing Customer Support and Satisfaction",
+    "What Are Inbound Call Center Services?",
+    "Benefits of Inbound Support for Businesses",
+    "Best Practices for Managing Inbound Calls",
+    "Measuring Success in Inbound Call Centers",
+    "Common Questions",
+    "How do inbound call centers improve customer satisfaction?",
+    "What should we measure first?",
+    "Can a small team use these services?",
+    "How should we protect customer data?",
+    "What is a good first queue?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
