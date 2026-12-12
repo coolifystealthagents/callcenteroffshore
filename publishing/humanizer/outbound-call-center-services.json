@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outbound-call-center-services.before.md",
+  "before_sha256": "fc6775aa885fd0afb720cd055d93aeb43c49046b632176dee28c1625a6c581d9",
+  "audit_path": "publishing/humanizer/audit/outbound-call-center-services.md",
+  "final_sha256": "d94a2d06b35279f303a86b5c8ddcef188cfaa0b3d23ff45247f1fa4803447f0f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outbound Call Center Services: Driving Sales and Customer Engagement",
+    "Introduction to Outbound Call Center Services",
+    "Key Uses and Benefits",
+    "Effective Campaign Strategies",
+    "Tracking and Optimizing Outbound Efforts",
+    "Common Questions",
+    "What do outbound call center services do?",
+    "How is outbound different from inbound?",
+    "What rules apply to outbound calls?",
+    "How do you measure outbound success?",
+    "Can a small business use outbound services?",
+    "What should stay in house?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
