@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-centers.before.md",
+  "before_sha256": "1d83333f272772824fc0ad98e68a6ed4352fb7c1e9564d2539d497fe07f73136",
+  "audit_path": "publishing/humanizer/audit/call-centers.md",
+  "final_sha256": "cb5aeeec54a0986aee7ed9a4d7ef2459d9fdb3293a321703152743ee1050e881",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Call Centers: Choosing the Right Solution for Your Business Needs",
+    "Types of Call Centers Explained",
+    "Pros and Cons of Each Model",
+    "Key Factors in Selecting a Call Center",
+    "Future Trends in Call Center Solutions",
+    "Common Questions",
+    "What factors should I consider when choosing a call center?",
+    "Is in-house always better than outsourced?",
+    "How much does a call center cost?",
+    "How do I check quality?",
+    "Can a small business use a call center?",
+    "What should stay in house?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
