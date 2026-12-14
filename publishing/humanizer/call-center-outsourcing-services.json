@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-outsourcing-services.before.md",
+  "before_sha256": "87328094aeb0a582df0b72133dd3396529c0b809a1869003d0aae789b22c0f8f",
+  "audit_path": "publishing/humanizer/audit/call-center-outsourcing-services.md",
+  "final_sha256": "e718bed162ede9d44429658125bbd490c485cf2273dfa3e9fde0ac738aee76e7",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Maximizing ROI with Call Center Outsourcing Services",
+    "Understanding Call Center Outsourcing Services",
+    "Strategies to Maximize ROI",
+    "Managing Vendor Relationships",
+    "Measuring and Improving Outsourcing Outcomes",
+    "Common Questions",
+    "How can businesses ensure quality when outsourcing call center services?",
+    "What is a good ROI for call center outsourcing?",
+    "Should I pay per hour or per resolved call?",
+    "How long does it take to see results?",
+    "What work should stay in house?",
+    "How do I compare two vendors?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
