@@ -103,3 +103,7 @@ a,summary{touch-action:manipulation}
 
 :scope{--ink:#132448;--accent:#91a4ed;--onaccent:#101715;--paper:#f0f3fa;--display:"Cabinet Grotesk";}:scope{--display:ServiceGuideHeading}
 :scope{display:block;width:100%;} [id]{scroll-margin-top:80px} }
+
+.readout > [data-redo-review] {
+  max-width: 68ch;
+}
