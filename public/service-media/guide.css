@@ -107,3 +107,7 @@ a,summary{touch-action:manipulation}
 .readout > [data-redo-review] {
   max-width: 68ch;
 }
+
+.service-experience .hero-grid > .service-layout-title {
+  padding-inline: var(--gutter, 20px);
+}
