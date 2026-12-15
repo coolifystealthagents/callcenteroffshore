@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-work-from-home.before.md",
+  "before_sha256": "041bbec896c4df48df1dc662baa0db31eedd1c4c55a5a85faa02fda3afa65f36",
+  "audit_path": "publishing/humanizer/audit/call-center-work-from-home.md",
+  "final_sha256": "c865fe61a9196c65f6dc3ca7c63cd2a52998da81d6c98847e05b2324481c5aea",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "How to Effectively Manage Call Center Work from Home Operations",
+    "Benefits of Work from Home in Call Centers",
+    "Essential Technologies for Remote Call Centers",
+    "Best Practices for Managing Remote Agents",
+    "Measuring Performance and Ensuring Quality",
+    "Common Questions",
+    "What are the main challenges of managing remote call center agents?",
+    "Which technologies are essential for work from home call centers?",
+    "How can businesses ensure data security with remote agents?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
