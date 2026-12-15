@@ -153,3 +153,8 @@ main:has(.service-layout-title) ::selection {
     font-size: clamp(1.75rem, 7.1vw, 3.2rem);
   }
 }
+
+
+.service-experience .hero-grid > .service-layout-title {
+  padding-inline: var(--gutter, 20px);
+}
