@@ -170,3 +170,14 @@ body{overflow-x:clip}
   .cco-cmp-table-wrap td:before{content:attr(data-label);display:block;margin-bottom:2px;color:#0f8f73;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
   .cco-cmp-table-wrap th:nth-child(n),.cco-cmp-table-wrap td:nth-child(n){width:100%}
 }
+
+/* Leave the description available to screen readers. */
+html:root body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root body main figure.sv-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root body main figure.rf-hero-photo,
+html:root body main figure.sv-hero-photo{border-bottom:0!important;padding-bottom:0!important}
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="callcenteroffshore.com/research"],[href$="callcenteroffshore.com/research"],[href$="callcenteroffshore.com/research/"])) body main DIV.research-card-grid:has(> :first-child:nth-last-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+}
+
