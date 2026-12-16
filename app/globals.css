@@ -116,6 +116,11 @@ body{overflow-x:clip}
 .cco-cmp-table-wrap th:nth-child(2),.cco-cmp-table-wrap td:nth-child(2){width:30%}
 .cco-cmp-table-wrap th:nth-child(3),.cco-cmp-table-wrap td:nth-child(3){width:28%}
 .cco-cmp-table-wrap th:nth-child(4),.cco-cmp-table-wrap td:nth-child(4){width:20%}
+.cco-cmp-table-five th:nth-child(1),.cco-cmp-table-five td:nth-child(1){width:16%}
+.cco-cmp-table-five th:nth-child(2),.cco-cmp-table-five td:nth-child(2){width:18%}
+.cco-cmp-table-five th:nth-child(3),.cco-cmp-table-five td:nth-child(3){width:20%}
+.cco-cmp-table-five th:nth-child(4),.cco-cmp-table-five td:nth-child(4){width:24%}
+.cco-cmp-table-five th:nth-child(5),.cco-cmp-table-five td:nth-child(5){width:22%}
 .cco-cmp-table-wrap td a{color:#0a7764;font-weight:800;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 .cco-cmp-banner{display:flex;justify-content:space-between;align-items:center;gap:26px;margin:38px 0;padding:28px 30px;background:#071c2c;color:#fff;border:1px solid #173b4d;border-left:8px solid #c9f83a;border-radius:14px;box-shadow:9px 9px 0 rgba(35,213,229,.18)}
 .cco-cmp-banner-copy{min-width:0}
