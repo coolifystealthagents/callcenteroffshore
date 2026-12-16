@@ -1,3 +1,4 @@
+import { december16BlogPosts } from './blog-dec16';
 import { december15BlogPosts } from './blog-dec15';
 import { december14BlogPosts } from './blog-dec14';
 import { december13BlogPosts } from './blog-dec13';
@@ -319,6 +320,7 @@ blogPosts.push(...december12BlogPosts);
 blogPosts.push(...december13BlogPosts);
 blogPosts.push(...december14BlogPosts);
 blogPosts.push(...december15BlogPosts);
+blogPosts.push(...december16BlogPosts);
 
 export const newestFirstBlogPosts = blogPosts
   .filter(post => !isPruned('/blog/' + post.slug))

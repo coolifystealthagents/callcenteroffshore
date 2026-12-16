@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-centers-that-work-from-home.before.md",
+  "before_sha256": "d0795a5eecf2dabc4fb1b0cf367f2c2a44ea06eb224d3a100cc10e50ba670351",
+  "audit_path": "publishing/humanizer/audit/call-centers-that-work-from-home.md",
+  "final_sha256": "c37b29ae87fe59c411daa452db5de3be66dbca7041e6dc554451b89481ed39ff",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Top Call Centers That Work from Home: What Buyers Should Know",
+    "Overview of Work From Home Call Centers",
+    "Criteria for Selecting Remote Call Center Vendors",
+    "Benefits and Risks of Remote Call Centers",
+    "Case Studies of Successful Remote Call Center Partnerships",
+    "Frequently Asked Questions",
+    "How do remote call centers maintain service quality?",
+    "What are common pricing models for outsourced remote call centers?",
+    "How to verify the security protocols of remote call centers?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
