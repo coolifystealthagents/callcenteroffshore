@@ -7,7 +7,7 @@ export function guideMetadata(page:Guide):Metadata {
   return {title:{absolute:page.title+" | "+new URL(page.url).hostname.replace(/^www\./,"")},description:page.description,alternates:{canonical:page.url},openGraph:{title:page.title,description:page.description,url:page.url,images:[new URL(page.hero,page.url).href]}};
 }
 export function ServiceGuide({page}:{page:Guide}) {
-  return <><link rel="stylesheet" href="/service-media/guide.css"/><main id="main-content" tabIndex={-1} className="service-experience" data-service-guide="" dangerouslySetInnerHTML={{ __html: guideBody(page) }} /></>;
+  return <><link rel="stylesheet" href="/service-media/guide17.css"/><main id="main-content" tabIndex={-1} className="vc-ledger" data-service-guide="" dangerouslySetInnerHTML={{ __html: guideBody(page) }} /></>;
 }
 
 // Keep the heading and its breadcrumb together across both hero columns.
@@ -15,7 +15,7 @@ function layoutHero(html: string) {
   return html.replace(/<div class="hero-copy">([\s\S]*?<\/h1>)/, '<div class="service-layout-title">$1</div><div class="hero-copy">');
 }
 
-const reviewMarker = '<section class="readout wrap"><h2>How quality is checked</h2>';
+const reviewMarker = '<section class="vc-readout vc-wrap"><h2>How quality is checked</h2>';
 
 function guideBody(page: Guide) {
   const body = layoutHero(page.html);
