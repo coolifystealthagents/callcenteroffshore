@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-outsourcing-companies.before.md",
+  "before_sha256": "a2f6b0a93c54f47e584fa388b173f3728e8ccbbac54db75292a2144526720f1f",
+  "audit_path": "publishing/humanizer/audit/call-center-outsourcing-companies.md",
+  "final_sha256": "6042ebe780ee03c48d2281b3b84a7ae9c4784c3c184c184d2b2f7aae6a3c38a7",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Choosing the Right Call Center Outsourcing Company for Your Business",
+    "Advantages of Outsourcing Call Center Services",
+    "Key Factors to Evaluate in Outsourcing Companies",
+    "Comparing Pricing and Service Models",
+    "Tips for Successful Outsourcing Partnerships",
+    "Frequently Asked Questions",
+    "What should I look for in a call center outsourcing company?",
+    "How do pricing models vary among outsourcing companies?",
+    "What are common pitfalls to avoid in outsourcing?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
