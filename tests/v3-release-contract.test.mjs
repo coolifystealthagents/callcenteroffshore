@@ -76,16 +76,28 @@ test('homepage hero starts directly below the header at every viewport', () => {
 
 test('service templates satisfy the long-form content contract', () => {
   const index = read('app/services/page.tsx');
+  const overview = read('app/_refresh/ServiceOverview.tsx');
+  const catalog = read('app/services/_published/Catalog.tsx');
   const detail = read('app/services/[slug]/page.tsx');
-  for (const phrase of ['Inputs', 'Boundaries', 'Outputs', 'Review', 'How to choose the first lane']) assert.match(index, new RegExp(phrase));
-  for (const phrase of ['Find by need', 'Complete directory', 'Customer experience', 'Leadership and sales', 'Business operations']) assert.match(index, new RegExp(phrase));
-  assert.match(index, /services-directory-hero/);
-  assert.match(index, /services-need-grid/);
-  assert.match(index, /services-lane-list/);
-  assert.doesNotMatch(index, /service-card-new|service-grid-new|service\.image|<Image/);
-  for (const phrase of ['Work in scope', 'Client decisions and boundaries', 'Controlled launch', 'A practical operating workflow', 'Quality should be visible', 'Questions to settle before launch', 'Related services']) assert.match(detail, new RegExp(phrase));
-  assert.match(detail, /FAQPage/);
-  assert.match(detail, /service\.image/);
+  const guide = read('app/services/_published/Guide.tsx');
+  const pages = JSON.parse(read('app/services/_published/pages.json'));
+
+  assert.match(index, /<ServiceOverview\/>/);
+  assert.match(overview, /id="service-directory"><PhotoCatalog\/>/);
+  assert.match(catalog, /data-service-directory=\\"complete/);
+  assert.match(detail, /<ServiceGuide page=\{page\}/);
+  assert.match(guide, /dangerouslySetInnerHTML/);
+  assert.match(guide, /guide17\.css/);
+
+  const catalogRoutes = new Set(catalog.match(/\/services\/[a-z0-9-]+/g) ?? []);
+  assert.deepEqual([...catalogRoutes].sort(), Object.keys(pages).sort());
+  for (const [route, page] of Object.entries(pages)) {
+    assert.ok(page.title && page.description && page.hero, route);
+    for (const section of ['scope', 'workflow', 'questions', 'handoff', 'worked-example']) {
+      assert.ok(page.html.includes(`id="${section}"`), `${route} missing ${section}`);
+    }
+    assert.equal((page.html.match(/class="vc-scope-icon vc-icon-[a-z]+"/g) ?? []).length, 3, route);
+  }
 });
 
 test('all editorial routes receive the shared complete TOC and sidebar system', () => {
