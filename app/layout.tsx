@@ -7,6 +7,7 @@ import type { Metadata } from 'next';
 import { VisibleProseSanitizer } from './visible-prose-sanitizer';
 
 import "./site-chrome-fixes.css";
+import "./typography.css";
 
 export const metadata: Metadata = {
   icons: { icon: '/logo.svg', shortcut: '/logo.svg', apple: '/logo.svg' },
