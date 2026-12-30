@@ -1,0 +1,29 @@
+{
+  "slug": "inbound-call-center",
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/inbound-call-center.before.md",
+  "before_sha256": "162f2a9d8abf59f1390b91a20ebf8c2fb5767dd76594bb2a6078e139adb37a39",
+  "audit_path": "publishing/humanizer/audit/inbound-call-center.md",
+  "final_sha256": "c17b1eddca5649554f3658bc078ade46b16f027d9478db4fc0054e1ee2ca1782",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Comparing Inbound and Outbound Call Center Services for Business Needs",
+    "Defining Inbound vs Outbound Call Center Services",
+    "Use Cases and Business Applications",
+    "Operational Differences and Staffing Requirements",
+    "Choosing the Right Service for Your Business",
+    "Frequently Asked Questions",
+    "What are the main differences between inbound and outbound call centers?",
+    "Which call center service suits different business objectives?",
+    "How do operational needs vary between inbound and outbound services?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

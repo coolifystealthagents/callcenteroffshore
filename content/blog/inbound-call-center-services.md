@@ -56,6 +56,8 @@ A customer who gets a fast answer may stay. A customer who waits may leave. Spee
 
 An inbound team can answer in minutes. It can also take calls at night and on weekends.
 
+Picture a small shop with one phone line. The owner sends order-status calls to a partner. The partner answers fast, so waits drop and the owner gets that time back.
+
 Your own staff can focus on complex work. The partner takes the repeat questions. This frees your team for the cases that need deep skill.
 
 One team can give the same answer each time. That keeps promises steady across shifts.
