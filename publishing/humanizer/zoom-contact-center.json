@@ -1,0 +1,29 @@
+{
+  "slug": "zoom-contact-center",
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/zoom-contact-center.before.md",
+  "before_sha256": "8c13c8b446e3ab3742b75bb1d0b189f4d20604d2486a6f2d99cc1c3c528c16dd",
+  "audit_path": "publishing/humanizer/audit/zoom-contact-center.md",
+  "final_sha256": "73012e6db21af178ec9c366419787bc22272bd1cb9cde94ba14e3059e7b18514",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Leveraging Zoom Contact Center for Modern Call Center Workforce Management",
+    "Introduction to Zoom Contact Center Features",
+    "Integrating Workforce Management with Zoom",
+    "Benefits of Cloud-Based Contact Centers",
+    "Best Practices for Implementing Zoom Contact Center",
+    "Frequently Asked Questions",
+    "What are the key features of Zoom Contact Center?",
+    "How does Zoom Contact Center support workforce management?",
+    "What are the advantages of cloud-based contact centers?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
