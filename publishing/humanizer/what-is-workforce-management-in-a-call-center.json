@@ -1,0 +1,29 @@
+{
+  "slug": "what-is-workforce-management-in-a-call-center",
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/what-is-workforce-management-in-a-call-center.before.md",
+  "before_sha256": "05e612b752d3a727201aa2b3bf9e50286a4fd171d9969d1e4ae55118c7a9ab4c",
+  "audit_path": "publishing/humanizer/audit/what-is-workforce-management-in-a-call-center.md",
+  "final_sha256": "4fdf2090bcc7d2e8837262cbf53a60ec7c468753023be05ea58e2cad666f4d17",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What Is Workforce Management in a Call Center? A Comprehensive Guide",
+    "Introduction to Workforce Management",
+    "Key Components of Call Center Workforce Management",
+    "Benefits of Effective Workforce Management",
+    "Tools and Best Practices",
+    "Frequently asked questions",
+    "What are the common challenges in call center workforce management?",
+    "How does workforce management affect agents?",
+    "What is the difference between forecasting and scheduling?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
